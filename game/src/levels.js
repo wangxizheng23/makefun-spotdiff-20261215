@@ -1,0 +1,111 @@
+/**
+ * Six Mirror Market levels, each with 7 high-contrast differences in panel coordinates (612x596).
+ */
+export const LEVELS = [
+  {
+    id: 'market',
+    number: 1,
+    name: 'Sunrise Market',
+    subtitle: 'Golden cobblestones & bustling stalls',
+    timeLimit: 150,
+    accent: '#ff9f43',
+    differences: [
+      { id: 'market-awning', x: 155, y: 195, r: 42, kind: 'pattern', label: 'Striped vs dotted stall awning' },
+      { id: 'market-clock', x: 306, y: 98, r: 38, kind: 'sign', label: 'Clock tower time 07:00 vs 09:30' },
+      { id: 'market-cat', x: 105, y: 505, r: 38, kind: 'animal', label: 'Orange tabby cat by crates' },
+      { id: 'market-oranges', x: 472, y: 428, r: 40, kind: 'color', label: 'Oranges vs green apples crate' },
+      { id: 'market-lantern', x: 526, y: 205, r: 38, kind: 'object', label: 'Extra red paper lantern' },
+      { id: 'market-sign', x: 430, y: 278, r: 40, kind: 'sign', label: 'Chalkboard price $4 vs $9' },
+      { id: 'market-flowerpot', x: 310, y: 488, r: 44, kind: 'moved', label: 'Shifted tulip planter' },
+    ],
+  },
+  {
+    id: 'harbor',
+    number: 2,
+    name: 'Harbor Festival',
+    subtitle: 'Bright sails & coastal pier',
+    timeLimit: 140,
+    accent: '#2bc4e3',
+    differences: [
+      { id: 'harbor-sail', x: 375, y: 225, r: 44, kind: 'color', label: 'Gold vs coral sailboat sail' },
+      { id: 'harbor-lighthouse', x: 98, y: 180, r: 40, kind: 'window', label: 'Lighthouse beacon lit vs dark' },
+      { id: 'harbor-pier-sign', x: 205, y: 365, r: 40, kind: 'sign', label: 'Pier sign PIER 3 vs PIER 8' },
+      { id: 'harbor-gull', x: 495, y: 118, r: 38, kind: 'animal', label: 'Soaring seagull in sky' },
+      { id: 'harbor-buoy', x: 155, y: 498, r: 40, kind: 'pattern', label: 'Striped vs dotted harbor buoy' },
+      { id: 'harbor-crate', x: 505, y: 465, r: 40, kind: 'object', label: 'Teal tackle chest on dock' },
+      { id: 'harbor-flag', x: 282, y: 128, r: 42, kind: 'moved', label: 'Flipped pier pennant flag' },
+    ],
+  },
+  {
+    id: 'garden',
+    number: 3,
+    name: 'Botanical Garden',
+    subtitle: 'Glass conservatory & blooming paths',
+    timeLimit: 130,
+    accent: '#34c759',
+    differences: [
+      { id: 'garden-roses', x: 120, y: 260, r: 42, kind: 'color', label: 'Red vs cobalt rose bush' },
+      { id: 'garden-butterfly', x: 448, y: 158, r: 38, kind: 'animal', label: 'Monarch butterfly above arch' },
+      { id: 'garden-wateringcan', x: 178, y: 492, r: 40, kind: 'object', label: 'Copper watering can by path' },
+      { id: 'garden-dome-window', x: 310, y: 145, r: 42, kind: 'window', label: 'Conservatory dome lit vs dark' },
+      { id: 'garden-sign', x: 492, y: 435, r: 40, kind: 'sign', label: 'Garden plaque ROSE vs IRIS' },
+      { id: 'garden-pots', x: 322, y: 486, r: 42, kind: 'pattern', label: 'Chevron vs dotted ceramic urn' },
+      { id: 'garden-frog', x: 312, y: 365, r: 44, kind: 'moved', label: 'Frog hopped between lily pads' },
+    ],
+  },
+  {
+    id: 'bookshop',
+    number: 4,
+    name: 'Cozy Bookshop',
+    subtitle: 'Oak shelves & reading nook',
+    timeLimit: 125,
+    accent: '#c97b36',
+    differences: [
+      { id: 'book-window', x: 306, y: 140, r: 44, kind: 'window', label: 'Arched window day vs starry night' },
+      { id: 'book-spines', x: 126, y: 188, r: 46, kind: 'color', label: 'Emerald vs coral book set' },
+      { id: 'book-sign', x: 492, y: 165, r: 40, kind: 'sign', label: 'Banner OPEN vs SALE' },
+      { id: 'book-owl', x: 515, y: 290, r: 38, kind: 'animal', label: 'Perched owl on right shelf' },
+      { id: 'book-cushion', x: 315, y: 478, r: 40, kind: 'pattern', label: 'Striped vs dotted armchair cushion' },
+      { id: 'book-teacup', x: 155, y: 455, r: 38, kind: 'object', label: 'Porcelain teapot on side table' },
+      { id: 'book-globe', x: 448, y: 432, r: 42, kind: 'moved', label: 'Shifted brass desk globe' },
+    ],
+  },
+  {
+    id: 'bakery',
+    number: 5,
+    name: 'Mountain Bakery',
+    subtitle: 'Alpine chalet & warm pastries',
+    timeLimit: 120,
+    accent: '#ff6b81',
+    differences: [
+      { id: 'bakery-chimney', x: 458, y: 92, r: 40, kind: 'object', label: 'Chimney smoke puffs' },
+      { id: 'bakery-awning', x: 306, y: 205, r: 44, kind: 'color', label: 'Berry-pink vs mint-teal awning' },
+      { id: 'bakery-menu', x: 115, y: 345, r: 40, kind: 'sign', label: 'Menu board 24c vs 42c' },
+      { id: 'bakery-cake', x: 312, y: 392, r: 42, kind: 'pattern', label: 'Strawberry striped vs blueberry dotted cake' },
+      { id: 'bakery-bird', x: 152, y: 152, r: 38, kind: 'animal', label: 'Blue alpine songbird on roof' },
+      { id: 'bakery-window', x: 498, y: 295, r: 40, kind: 'window', label: 'Chalet upper window lit vs dark' },
+      { id: 'bakery-pretzel', x: 462, y: 488, r: 44, kind: 'moved', label: 'Moved pretzel sign basket' },
+    ],
+  },
+  {
+    id: 'fair',
+    number: 6,
+    name: 'Moonlit Fair',
+    subtitle: 'Glowing Ferris wheel & carnival lights',
+    timeLimit: 115,
+    accent: '#a875ff',
+    differences: [
+      { id: 'fair-ferris', x: 195, y: 205, r: 44, kind: 'color', label: 'Lime vs magenta top Ferris car' },
+      { id: 'fair-moon', x: 485, y: 92, r: 42, kind: 'moved', label: 'Shifted & flipped crescent moon' },
+      { id: 'fair-tent', x: 448, y: 305, r: 44, kind: 'pattern', label: 'Striped vs starred carnival roof' },
+      { id: 'fair-sign', x: 448, y: 405, r: 40, kind: 'sign', label: 'Booth neon sign WIN! vs FUN!' },
+      { id: 'fair-balloons', x: 115, y: 375, r: 40, kind: 'object', label: 'Cluster of floating balloons' },
+      { id: 'fair-booth-window', x: 285, y: 445, r: 40, kind: 'window', label: 'Ticket kiosk lit vs dark' },
+      { id: 'fair-cat', x: 522, y: 512, r: 38, kind: 'animal', label: 'Tuxedo fairground kitten' },
+    ],
+  },
+];
+
+export function getLevel(index) {
+  return LEVELS[Math.max(0, Math.min(LEVELS.length - 1, index))];
+}
